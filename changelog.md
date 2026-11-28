@@ -8,6 +8,8 @@ All notable changes, profile revisions, and portfolio updates for the AMFI-Disab
 
 ### Documentation
 
+- Updated the English and Chinese roadmaps with the verified PathDeck and Brew-Ghost fixes and their remaining packaged-app checks.
+
 - Published a bilingual project roadmap (`docs/roadmap.md`, `docs/roadmap.zh-cn.md`) with acceptance checks for each area.
 - Added Simplified Chinese project and contribution guides and bilingual feedback templates.
 
