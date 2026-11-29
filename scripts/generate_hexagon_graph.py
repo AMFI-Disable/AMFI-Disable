@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Generate dark and light hexagonal GitHub contribution graph SVGs."""
 
+from datetime import date
 import http.client
 import math
 import os
@@ -36,13 +37,21 @@ def fetch_contributions() -> tuple[int, dict[tuple[int, int], tuple[int, str]]]:
         req = urllib.request.Request(URL, headers={"User-Agent": "Mozilla/5.0"})
         with urllib.request.urlopen(req, timeout=20) as resp:
             html = resp.read().decode("utf-8", errors="ignore")
-    except http.client.IncompleteRead as exc:
-        html = exc.partial.decode("utf-8", errors="ignore")
-    if "contribution-day-component" not in html:
-        html = subprocess.check_output(["curl", "-sL", URL], text=True)
+    except (OSError, http.client.IncompleteRead):
+        html = ""
+    try:
+        return parse_calendar(html)
+    except ValueError:
+        html = subprocess.check_output(["curl", "--fail", "--silent", "--show-error", "--location",
+                                        "--max-time", "30", URL], text=True)
+        return parse_calendar(html)
 
+
+def parse_calendar(html: str) -> tuple[int, dict[tuple[int, int], tuple[int, str]]]:
     total_match = re.search(r"([\d,]+)\s+contributions?\s+in\s+the\s+last\s+year", html)
-    total = int(total_match.group(1).replace(",", "")) if total_match else 0
+    if not total_match:
+        raise ValueError("Missing annual contribution total")
+    total = int(total_match.group(1).replace(",", ""))
 
     cells: dict[tuple[int, int], tuple[int, str]] = {}
     pattern = re.compile(
@@ -50,6 +59,9 @@ def fetch_contributions() -> tuple[int, dict[tuple[int, int], tuple[int, str]]]:
     )
     for date_str, row_s, col_s, level_s in pattern.findall(html):
         cells[(int(row_s), int(col_s))] = (int(level_s), date_str)
+    dates = {date.fromisoformat(day) for _, day in cells.values()}
+    if len(dates) < 365 or len(dates) != len(cells) or (max(dates) - min(dates)).days + 1 != len(dates):
+        raise ValueError("Incomplete annual contribution calendar")
     return total, cells
 
 

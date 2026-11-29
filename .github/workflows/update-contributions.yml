@@ -28,6 +28,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: python3 scripts/update_star_history.py
 
+      - name: Test Profile Generators
+        run: python3 -m unittest discover -s scripts
+
       - name: Commit Updated Graphs
         run: |
           git config user.name "AMFI-Disable"
