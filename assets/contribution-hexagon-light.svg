@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="819" height="173" viewBox="0 0 819 173" role="img" aria-label="AMFI-Disable hexagonal contribution graph">
   <rect x="0.5" y="0.5" width="818" height="172" rx="12" fill="#ffffff" stroke="#d0d7de"/>
-  <text x="24.0" y="28" fill="#1f2328" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600">@AMFI-Disable · 2,221 contributions in the last year</text>
+  <text x="24.0" y="28" fill="#1f2328" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600">@AMFI-Disable · 2,267 contributions in the last year</text>
   <polygon points="37.81,51.70 37.81,59.10 31.40,62.80 24.99,59.10 24.99,51.70 31.40,48.00" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2025-11-30: level 0</title></polygon>
   <polygon points="52.23,51.70 52.23,59.10 45.82,62.80 39.41,59.10 39.41,51.70 45.82,48.00" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2025-12-07: level 0</title></polygon>
   <polygon points="66.64,51.70 66.64,59.10 60.23,62.80 53.83,59.10 53.83,51.70 60.23,48.00" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2025-12-14: level 0</title></polygon>
@@ -46,13 +46,13 @@
   <polygon points="643.33,51.70 643.33,59.10 636.92,62.80 630.51,59.10 630.51,51.70 636.92,48.00" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-09-20: level 1</title></polygon>
   <polygon points="657.75,51.70 657.75,59.10 651.34,62.80 644.93,59.10 644.93,51.70 651.34,48.00" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-09-27: level 1</title></polygon>
   <polygon points="672.16,51.70 672.16,59.10 665.76,62.80 659.35,59.10 659.35,51.70 665.76,48.00" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2026-10-04: level 0</title></polygon>
-  <polygon points="686.58,51.70 686.58,59.10 680.17,62.80 673.76,59.10 673.76,51.70 680.17,48.00" fill="#30a14e" stroke="#ffffff" stroke-width="0.6"><title>2026-10-11: level 3</title></polygon>
+  <polygon points="686.58,51.70 686.58,59.10 680.17,62.80 673.76,59.10 673.76,51.70 680.17,48.00" fill="#40c463" stroke="#ffffff" stroke-width="0.6"><title>2026-10-11: level 2</title></polygon>
   <polygon points="701.00,51.70 701.00,59.10 694.59,62.80 688.18,59.10 688.18,51.70 694.59,48.00" fill="#40c463" stroke="#ffffff" stroke-width="0.6"><title>2026-10-18: level 2</title></polygon>
   <polygon points="715.42,51.70 715.42,59.10 709.01,62.80 702.60,59.10 702.60,51.70 709.01,48.00" fill="#40c463" stroke="#ffffff" stroke-width="0.6"><title>2026-10-25: level 2</title></polygon>
-  <polygon points="729.83,51.70 729.83,59.10 723.42,62.80 717.02,59.10 717.02,51.70 723.42,48.00" fill="#40c463" stroke="#ffffff" stroke-width="0.6"><title>2026-11-01: level 2</title></polygon>
+  <polygon points="729.83,51.70 729.83,59.10 723.42,62.80 717.02,59.10 717.02,51.70 723.42,48.00" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-11-01: level 1</title></polygon>
   <polygon points="744.25,51.70 744.25,59.10 737.84,62.80 731.43,59.10 731.43,51.70 737.84,48.00" fill="#40c463" stroke="#ffffff" stroke-width="0.6"><title>2026-11-08: level 2</title></polygon>
   <polygon points="758.67,51.70 758.67,59.10 752.26,62.80 745.85,59.10 745.85,51.70 752.26,48.00" fill="#40c463" stroke="#ffffff" stroke-width="0.6"><title>2026-11-15: level 2</title></polygon>
-  <polygon points="773.08,51.70 773.08,59.10 766.68,62.80 760.27,59.10 760.27,51.70 766.68,48.00" fill="#30a14e" stroke="#ffffff" stroke-width="0.6"><title>2026-11-22: level 3</title></polygon>
+  <polygon points="773.08,51.70 773.08,59.10 766.68,62.80 760.27,59.10 760.27,51.70 766.68,48.00" fill="#40c463" stroke="#ffffff" stroke-width="0.6"><title>2026-11-22: level 2</title></polygon>
   <polygon points="787.50,51.70 787.50,59.10 781.09,62.80 774.68,59.10 774.68,51.70 781.09,48.00" fill="#216e39" stroke="#ffffff" stroke-width="0.6"><title>2026-11-29: level 4</title></polygon>
   <polygon points="45.02,64.40 45.02,71.80 38.61,75.50 32.20,71.80 32.20,64.40 38.61,60.70" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2025-12-01: level 0</title></polygon>
   <polygon points="59.43,64.40 59.43,71.80 53.03,75.50 46.62,71.80 46.62,64.40 53.03,60.70" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2025-12-08: level 0</title></polygon>
@@ -89,7 +89,7 @@
   <polygon points="506.37,64.40 506.37,71.80 499.96,75.50 493.55,71.80 493.55,64.40 499.96,60.70" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2026-07-13: level 0</title></polygon>
   <polygon points="520.78,64.40 520.78,71.80 514.38,75.50 507.97,71.80 507.97,64.40 514.38,60.70" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-07-20: level 1</title></polygon>
   <polygon points="535.20,64.40 535.20,71.80 528.79,75.50 522.38,71.80 522.38,64.40 528.79,60.70" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2026-07-27: level 0</title></polygon>
-  <polygon points="549.62,64.40 549.62,71.80 543.21,75.50 536.80,71.80 536.80,64.40 543.21,60.70" fill="#40c463" stroke="#ffffff" stroke-width="0.6"><title>2026-08-03: level 2</title></polygon>
+  <polygon points="549.62,64.40 549.62,71.80 543.21,75.50 536.80,71.80 536.80,64.40 543.21,60.70" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-08-03: level 1</title></polygon>
   <polygon points="564.04,64.40 564.04,71.80 557.63,75.50 551.22,71.80 551.22,64.40 557.63,60.70" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2026-08-10: level 0</title></polygon>
   <polygon points="578.45,64.40 578.45,71.80 572.04,75.50 565.64,71.80 565.64,64.40 572.04,60.70" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2026-08-17: level 0</title></polygon>
   <polygon points="592.87,64.40 592.87,71.80 586.46,75.50 580.05,71.80 580.05,64.40 586.46,60.70" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2026-08-24: level 0</title></polygon>
@@ -105,7 +105,8 @@
   <polygon points="737.04,64.40 737.04,71.80 730.63,75.50 724.22,71.80 724.22,64.40 730.63,60.70" fill="#40c463" stroke="#ffffff" stroke-width="0.6"><title>2026-11-02: level 2</title></polygon>
   <polygon points="751.46,64.40 751.46,71.80 745.05,75.50 738.64,71.80 738.64,64.40 745.05,60.70" fill="#40c463" stroke="#ffffff" stroke-width="0.6"><title>2026-11-09: level 2</title></polygon>
   <polygon points="765.88,64.40 765.88,71.80 759.47,75.50 753.06,71.80 753.06,64.40 759.47,60.70" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-11-16: level 1</title></polygon>
-  <polygon points="780.29,64.40 780.29,71.80 773.88,75.50 767.48,71.80 767.48,64.40 773.88,60.70" fill="#30a14e" stroke="#ffffff" stroke-width="0.6"><title>2026-11-23: level 3</title></polygon>
+  <polygon points="780.29,64.40 780.29,71.80 773.88,75.50 767.48,71.80 767.48,64.40 773.88,60.70" fill="#40c463" stroke="#ffffff" stroke-width="0.6"><title>2026-11-23: level 2</title></polygon>
+  <polygon points="794.71,64.40 794.71,71.80 788.30,75.50 781.89,71.80 781.89,64.40 788.30,60.70" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-11-30: level 1</title></polygon>
   <polygon points="37.81,77.10 37.81,84.50 31.40,88.20 24.99,84.50 24.99,77.10 31.40,73.40" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2025-12-02: level 0</title></polygon>
   <polygon points="52.23,77.10 52.23,84.50 45.82,88.20 39.41,84.50 39.41,77.10 45.82,73.40" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2025-12-09: level 0</title></polygon>
   <polygon points="66.64,77.10 66.64,84.50 60.23,88.20 53.83,84.50 53.83,77.10 60.23,73.40" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2025-12-16: level 0</title></polygon>
@@ -138,10 +139,10 @@
   <polygon points="455.91,77.10 455.91,84.50 449.50,88.20 443.09,84.50 443.09,77.10 449.50,73.40" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2026-06-23: level 0</title></polygon>
   <polygon points="470.32,77.10 470.32,84.50 463.92,88.20 457.51,84.50 457.51,77.10 463.92,73.40" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2026-06-30: level 0</title></polygon>
   <polygon points="484.74,77.10 484.74,84.50 478.33,88.20 471.92,84.50 471.92,77.10 478.33,73.40" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-07-07: level 1</title></polygon>
-  <polygon points="499.16,77.10 499.16,84.50 492.75,88.20 486.34,84.50 486.34,77.10 492.75,73.40" fill="#30a14e" stroke="#ffffff" stroke-width="0.6"><title>2026-07-14: level 3</title></polygon>
-  <polygon points="513.58,77.10 513.58,84.50 507.17,88.20 500.76,84.50 500.76,77.10 507.17,73.40" fill="#40c463" stroke="#ffffff" stroke-width="0.6"><title>2026-07-21: level 2</title></polygon>
+  <polygon points="499.16,77.10 499.16,84.50 492.75,88.20 486.34,84.50 486.34,77.10 492.75,73.40" fill="#40c463" stroke="#ffffff" stroke-width="0.6"><title>2026-07-14: level 2</title></polygon>
+  <polygon points="513.58,77.10 513.58,84.50 507.17,88.20 500.76,84.50 500.76,77.10 507.17,73.40" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-07-21: level 1</title></polygon>
   <polygon points="527.99,77.10 527.99,84.50 521.58,88.20 515.18,84.50 515.18,77.10 521.58,73.40" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2026-07-28: level 0</title></polygon>
-  <polygon points="542.41,77.10 542.41,84.50 536.00,88.20 529.59,84.50 529.59,77.10 536.00,73.40" fill="#40c463" stroke="#ffffff" stroke-width="0.6"><title>2026-08-04: level 2</title></polygon>
+  <polygon points="542.41,77.10 542.41,84.50 536.00,88.20 529.59,84.50 529.59,77.10 536.00,73.40" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-08-04: level 1</title></polygon>
   <polygon points="556.83,77.10 556.83,84.50 550.42,88.20 544.01,84.50 544.01,77.10 550.42,73.40" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2026-08-11: level 0</title></polygon>
   <polygon points="571.24,77.10 571.24,84.50 564.84,88.20 558.43,84.50 558.43,77.10 564.84,73.40" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2026-08-18: level 0</title></polygon>
   <polygon points="585.66,77.10 585.66,84.50 579.25,88.20 572.84,84.50 572.84,77.10 579.25,73.40" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2026-08-25: level 0</title></polygon>
@@ -156,7 +157,7 @@
   <polygon points="715.42,77.10 715.42,84.50 709.01,88.20 702.60,84.50 702.60,77.10 709.01,73.40" fill="#40c463" stroke="#ffffff" stroke-width="0.6"><title>2026-10-27: level 2</title></polygon>
   <polygon points="729.83,77.10 729.83,84.50 723.42,88.20 717.02,84.50 717.02,77.10 723.42,73.40" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-11-03: level 1</title></polygon>
   <polygon points="744.25,77.10 744.25,84.50 737.84,88.20 731.43,84.50 731.43,77.10 737.84,73.40" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-11-10: level 1</title></polygon>
-  <polygon points="758.67,77.10 758.67,84.50 752.26,88.20 745.85,84.50 745.85,77.10 752.26,73.40" fill="#30a14e" stroke="#ffffff" stroke-width="0.6"><title>2026-11-17: level 3</title></polygon>
+  <polygon points="758.67,77.10 758.67,84.50 752.26,88.20 745.85,84.50 745.85,77.10 752.26,73.40" fill="#40c463" stroke="#ffffff" stroke-width="0.6"><title>2026-11-17: level 2</title></polygon>
   <polygon points="773.08,77.10 773.08,84.50 766.68,88.20 760.27,84.50 760.27,77.10 766.68,73.40" fill="#40c463" stroke="#ffffff" stroke-width="0.6"><title>2026-11-24: level 2</title></polygon>
   <polygon points="45.02,89.80 45.02,97.20 38.61,100.90 32.20,97.20 32.20,89.80 38.61,86.10" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2025-12-03: level 0</title></polygon>
   <polygon points="59.43,89.80 59.43,97.20 53.03,100.90 46.62,97.20 46.62,89.80 53.03,86.10" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2025-12-10: level 0</title></polygon>
@@ -189,9 +190,9 @@
   <polygon points="448.70,89.80 448.70,97.20 442.29,100.90 435.88,97.20 435.88,89.80 442.29,86.10" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2026-06-17: level 0</title></polygon>
   <polygon points="463.12,89.80 463.12,97.20 456.71,100.90 450.30,97.20 450.30,89.80 456.71,86.10" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2026-06-24: level 0</title></polygon>
   <polygon points="477.53,89.80 477.53,97.20 471.12,100.90 464.72,97.20 464.72,89.80 471.12,86.10" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2026-07-01: level 0</title></polygon>
-  <polygon points="491.95,89.80 491.95,97.20 485.54,100.90 479.13,97.20 479.13,89.80 485.54,86.10" fill="#40c463" stroke="#ffffff" stroke-width="0.6"><title>2026-07-08: level 2</title></polygon>
-  <polygon points="506.37,89.80 506.37,97.20 499.96,100.90 493.55,97.20 493.55,89.80 499.96,86.10" fill="#40c463" stroke="#ffffff" stroke-width="0.6"><title>2026-07-15: level 2</title></polygon>
-  <polygon points="520.78,89.80 520.78,97.20 514.38,100.90 507.97,97.20 507.97,89.80 514.38,86.10" fill="#40c463" stroke="#ffffff" stroke-width="0.6"><title>2026-07-22: level 2</title></polygon>
+  <polygon points="491.95,89.80 491.95,97.20 485.54,100.90 479.13,97.20 479.13,89.80 485.54,86.10" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-07-08: level 1</title></polygon>
+  <polygon points="506.37,89.80 506.37,97.20 499.96,100.90 493.55,97.20 493.55,89.80 499.96,86.10" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-07-15: level 1</title></polygon>
+  <polygon points="520.78,89.80 520.78,97.20 514.38,100.90 507.97,97.20 507.97,89.80 514.38,86.10" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-07-22: level 1</title></polygon>
   <polygon points="535.20,89.80 535.20,97.20 528.79,100.90 522.38,97.20 522.38,89.80 528.79,86.10" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-07-29: level 1</title></polygon>
   <polygon points="549.62,89.80 549.62,97.20 543.21,100.90 536.80,97.20 536.80,89.80 543.21,86.10" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-08-05: level 1</title></polygon>
   <polygon points="564.04,89.80 564.04,97.20 557.63,100.90 551.22,97.20 551.22,89.80 557.63,86.10" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2026-08-12: level 0</title></polygon>
@@ -206,10 +207,10 @@
   <polygon points="693.79,89.80 693.79,97.20 687.38,100.90 680.97,97.20 680.97,89.80 687.38,86.10" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-10-14: level 1</title></polygon>
   <polygon points="708.21,89.80 708.21,97.20 701.80,100.90 695.39,97.20 695.39,89.80 701.80,86.10" fill="#216e39" stroke="#ffffff" stroke-width="0.6"><title>2026-10-21: level 4</title></polygon>
   <polygon points="722.62,89.80 722.62,97.20 716.22,100.90 709.81,97.20 709.81,89.80 716.22,86.10" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-10-28: level 1</title></polygon>
-  <polygon points="737.04,89.80 737.04,97.20 730.63,100.90 724.22,97.20 724.22,89.80 730.63,86.10" fill="#40c463" stroke="#ffffff" stroke-width="0.6"><title>2026-11-04: level 2</title></polygon>
+  <polygon points="737.04,89.80 737.04,97.20 730.63,100.90 724.22,97.20 724.22,89.80 730.63,86.10" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-11-04: level 1</title></polygon>
   <polygon points="751.46,89.80 751.46,97.20 745.05,100.90 738.64,97.20 738.64,89.80 745.05,86.10" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-11-11: level 1</title></polygon>
-  <polygon points="765.88,89.80 765.88,97.20 759.47,100.90 753.06,97.20 753.06,89.80 759.47,86.10" fill="#40c463" stroke="#ffffff" stroke-width="0.6"><title>2026-11-18: level 2</title></polygon>
-  <polygon points="780.29,89.80 780.29,97.20 773.88,100.90 767.48,97.20 767.48,89.80 773.88,86.10" fill="#216e39" stroke="#ffffff" stroke-width="0.6"><title>2026-11-25: level 4</title></polygon>
+  <polygon points="765.88,89.80 765.88,97.20 759.47,100.90 753.06,97.20 753.06,89.80 759.47,86.10" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-11-18: level 1</title></polygon>
+  <polygon points="780.29,89.80 780.29,97.20 773.88,100.90 767.48,97.20 767.48,89.80 773.88,86.10" fill="#30a14e" stroke="#ffffff" stroke-width="0.6"><title>2026-11-25: level 3</title></polygon>
   <polygon points="37.81,102.50 37.81,109.90 31.40,113.60 24.99,109.90 24.99,102.50 31.40,98.80" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2025-12-04: level 0</title></polygon>
   <polygon points="52.23,102.50 52.23,109.90 45.82,113.60 39.41,109.90 39.41,102.50 45.82,98.80" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2025-12-11: level 0</title></polygon>
   <polygon points="66.64,102.50 66.64,109.90 60.23,113.60 53.83,109.90 53.83,102.50 60.23,98.80" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2025-12-18: level 0</title></polygon>
@@ -244,7 +245,7 @@
   <polygon points="484.74,102.50 484.74,109.90 478.33,113.60 471.92,109.90 471.92,102.50 478.33,98.80" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-07-09: level 1</title></polygon>
   <polygon points="499.16,102.50 499.16,109.90 492.75,113.60 486.34,109.90 486.34,102.50 492.75,98.80" fill="#40c463" stroke="#ffffff" stroke-width="0.6"><title>2026-07-16: level 2</title></polygon>
   <polygon points="513.58,102.50 513.58,109.90 507.17,113.60 500.76,109.90 500.76,102.50 507.17,98.80" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-07-23: level 1</title></polygon>
-  <polygon points="527.99,102.50 527.99,109.90 521.58,113.60 515.18,109.90 515.18,102.50 521.58,98.80" fill="#40c463" stroke="#ffffff" stroke-width="0.6"><title>2026-07-30: level 2</title></polygon>
+  <polygon points="527.99,102.50 527.99,109.90 521.58,113.60 515.18,109.90 515.18,102.50 521.58,98.80" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-07-30: level 1</title></polygon>
   <polygon points="542.41,102.50 542.41,109.90 536.00,113.60 529.59,109.90 529.59,102.50 536.00,98.80" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-08-06: level 1</title></polygon>
   <polygon points="556.83,102.50 556.83,109.90 550.42,113.60 544.01,109.90 544.01,102.50 550.42,98.80" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2026-08-13: level 0</title></polygon>
   <polygon points="571.24,102.50 571.24,109.90 564.84,113.60 558.43,109.90 558.43,102.50 564.84,98.80" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2026-08-20: level 0</title></polygon>
@@ -256,12 +257,12 @@
   <polygon points="657.75,102.50 657.75,109.90 651.34,113.60 644.93,109.90 644.93,102.50 651.34,98.80" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-10-01: level 1</title></polygon>
   <polygon points="672.16,102.50 672.16,109.90 665.76,113.60 659.35,109.90 659.35,102.50 665.76,98.80" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2026-10-08: level 0</title></polygon>
   <polygon points="686.58,102.50 686.58,109.90 680.17,113.60 673.76,109.90 673.76,102.50 680.17,98.80" fill="#40c463" stroke="#ffffff" stroke-width="0.6"><title>2026-10-15: level 2</title></polygon>
-  <polygon points="701.00,102.50 701.00,109.90 694.59,113.60 688.18,109.90 688.18,102.50 694.59,98.80" fill="#40c463" stroke="#ffffff" stroke-width="0.6"><title>2026-10-22: level 2</title></polygon>
+  <polygon points="701.00,102.50 701.00,109.90 694.59,113.60 688.18,109.90 688.18,102.50 694.59,98.80" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-10-22: level 1</title></polygon>
   <polygon points="715.42,102.50 715.42,109.90 709.01,113.60 702.60,109.90 702.60,102.50 709.01,98.80" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-10-29: level 1</title></polygon>
   <polygon points="729.83,102.50 729.83,109.90 723.42,113.60 717.02,109.90 717.02,102.50 723.42,98.80" fill="#40c463" stroke="#ffffff" stroke-width="0.6"><title>2026-11-05: level 2</title></polygon>
   <polygon points="744.25,102.50 744.25,109.90 737.84,113.60 731.43,109.90 731.43,102.50 737.84,98.80" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-11-12: level 1</title></polygon>
   <polygon points="758.67,102.50 758.67,109.90 752.26,113.60 745.85,109.90 745.85,102.50 752.26,98.80" fill="#216e39" stroke="#ffffff" stroke-width="0.6"><title>2026-11-19: level 4</title></polygon>
-  <polygon points="773.08,102.50 773.08,109.90 766.68,113.60 760.27,109.90 760.27,102.50 766.68,98.80" fill="#216e39" stroke="#ffffff" stroke-width="0.6"><title>2026-11-26: level 4</title></polygon>
+  <polygon points="773.08,102.50 773.08,109.90 766.68,113.60 760.27,109.90 760.27,102.50 766.68,98.80" fill="#30a14e" stroke="#ffffff" stroke-width="0.6"><title>2026-11-26: level 3</title></polygon>
   <polygon points="45.02,115.20 45.02,122.60 38.61,126.30 32.20,122.60 32.20,115.20 38.61,111.50" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2025-12-05: level 0</title></polygon>
   <polygon points="59.43,115.20 59.43,122.60 53.03,126.30 46.62,122.60 46.62,115.20 53.03,111.50" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2025-12-12: level 0</title></polygon>
   <polygon points="73.85,115.20 73.85,122.60 67.44,126.30 61.03,122.60 61.03,115.20 67.44,111.50" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2025-12-19: level 0</title></polygon>
@@ -282,7 +283,7 @@
   <polygon points="290.11,115.20 290.11,122.60 283.70,126.30 277.29,122.60 277.29,115.20 283.70,111.50" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-04-03: level 1</title></polygon>
   <polygon points="304.53,115.20 304.53,122.60 298.12,126.30 291.71,122.60 291.71,115.20 298.12,111.50" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2026-04-10: level 0</title></polygon>
   <polygon points="318.94,115.20 318.94,122.60 312.53,126.30 306.13,122.60 306.13,115.20 312.53,111.50" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2026-04-17: level 0</title></polygon>
-  <polygon points="333.36,115.20 333.36,122.60 326.95,126.30 320.54,122.60 320.54,115.20 326.95,111.50" fill="#40c463" stroke="#ffffff" stroke-width="0.6"><title>2026-04-24: level 2</title></polygon>
+  <polygon points="333.36,115.20 333.36,122.60 326.95,126.30 320.54,122.60 320.54,115.20 326.95,111.50" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-04-24: level 1</title></polygon>
   <polygon points="347.78,115.20 347.78,122.60 341.37,126.30 334.96,122.60 334.96,115.20 341.37,111.50" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2026-05-01: level 0</title></polygon>
   <polygon points="362.20,115.20 362.20,122.60 355.79,126.30 349.38,122.60 349.38,115.20 355.79,111.50" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2026-05-08: level 0</title></polygon>
   <polygon points="376.61,115.20 376.61,122.60 370.20,126.30 363.80,122.60 363.80,115.20 370.20,111.50" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2026-05-15: level 0</title></polygon>
@@ -312,8 +313,8 @@
   <polygon points="722.62,115.20 722.62,122.60 716.22,126.30 709.81,122.60 709.81,115.20 716.22,111.50" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-10-30: level 1</title></polygon>
   <polygon points="737.04,115.20 737.04,122.60 730.63,126.30 724.22,122.60 724.22,115.20 730.63,111.50" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2026-11-06: level 0</title></polygon>
   <polygon points="751.46,115.20 751.46,122.60 745.05,126.30 738.64,122.60 738.64,115.20 745.05,111.50" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-11-13: level 1</title></polygon>
-  <polygon points="765.88,115.20 765.88,122.60 759.47,126.30 753.06,122.60 753.06,115.20 759.47,111.50" fill="#216e39" stroke="#ffffff" stroke-width="0.6"><title>2026-11-20: level 4</title></polygon>
-  <polygon points="780.29,115.20 780.29,122.60 773.88,126.30 767.48,122.60 767.48,115.20 773.88,111.50" fill="#216e39" stroke="#ffffff" stroke-width="0.6"><title>2026-11-27: level 4</title></polygon>
+  <polygon points="765.88,115.20 765.88,122.60 759.47,126.30 753.06,122.60 753.06,115.20 759.47,111.50" fill="#30a14e" stroke="#ffffff" stroke-width="0.6"><title>2026-11-20: level 3</title></polygon>
+  <polygon points="780.29,115.20 780.29,122.60 773.88,126.30 767.48,122.60 767.48,115.20 773.88,111.50" fill="#30a14e" stroke="#ffffff" stroke-width="0.6"><title>2026-11-27: level 3</title></polygon>
   <polygon points="37.81,127.90 37.81,135.30 31.40,139.00 24.99,135.30 24.99,127.90 31.40,124.20" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2025-12-06: level 0</title></polygon>
   <polygon points="52.23,127.90 52.23,135.30 45.82,139.00 39.41,135.30 39.41,127.90 45.82,124.20" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2025-12-13: level 0</title></polygon>
   <polygon points="66.64,127.90 66.64,135.30 60.23,139.00 53.83,135.30 53.83,127.90 60.23,124.20" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2025-12-20: level 0</title></polygon>
@@ -358,14 +359,14 @@
   <polygon points="628.91,127.90 628.91,135.30 622.50,139.00 616.10,135.30 616.10,127.90 622.50,124.20" fill="#ebedf0" stroke="#ffffff" stroke-width="0.6"><title>2026-09-19: level 0</title></polygon>
   <polygon points="643.33,127.90 643.33,135.30 636.92,139.00 630.51,135.30 630.51,127.90 636.92,124.20" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-09-26: level 1</title></polygon>
   <polygon points="657.75,127.90 657.75,135.30 651.34,139.00 644.93,135.30 644.93,127.90 651.34,124.20" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-10-03: level 1</title></polygon>
-  <polygon points="672.16,127.90 672.16,135.30 665.76,139.00 659.35,135.30 659.35,127.90 665.76,124.20" fill="#216e39" stroke="#ffffff" stroke-width="0.6"><title>2026-10-10: level 4</title></polygon>
-  <polygon points="686.58,127.90 686.58,135.30 680.17,139.00 673.76,135.30 673.76,127.90 680.17,124.20" fill="#30a14e" stroke="#ffffff" stroke-width="0.6"><title>2026-10-17: level 3</title></polygon>
-  <polygon points="701.00,127.90 701.00,135.30 694.59,139.00 688.18,135.30 688.18,127.90 694.59,124.20" fill="#40c463" stroke="#ffffff" stroke-width="0.6"><title>2026-10-24: level 2</title></polygon>
+  <polygon points="672.16,127.90 672.16,135.30 665.76,139.00 659.35,135.30 659.35,127.90 665.76,124.20" fill="#30a14e" stroke="#ffffff" stroke-width="0.6"><title>2026-10-10: level 3</title></polygon>
+  <polygon points="686.58,127.90 686.58,135.30 680.17,139.00 673.76,135.30 673.76,127.90 680.17,124.20" fill="#40c463" stroke="#ffffff" stroke-width="0.6"><title>2026-10-17: level 2</title></polygon>
+  <polygon points="701.00,127.90 701.00,135.30 694.59,139.00 688.18,135.30 688.18,127.90 694.59,124.20" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-10-24: level 1</title></polygon>
   <polygon points="715.42,127.90 715.42,135.30 709.01,139.00 702.60,135.30 702.60,127.90 709.01,124.20" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-10-31: level 1</title></polygon>
   <polygon points="729.83,127.90 729.83,135.30 723.42,139.00 717.02,135.30 717.02,127.90 723.42,124.20" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-11-07: level 1</title></polygon>
   <polygon points="744.25,127.90 744.25,135.30 737.84,139.00 731.43,135.30 731.43,127.90 737.84,124.20" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-11-14: level 1</title></polygon>
   <polygon points="758.67,127.90 758.67,135.30 752.26,139.00 745.85,135.30 745.85,127.90 752.26,124.20" fill="#9be9a8" stroke="#ffffff" stroke-width="0.6"><title>2026-11-21: level 1</title></polygon>
-  <polygon points="773.08,127.90 773.08,135.30 766.68,139.00 760.27,135.30 760.27,127.90 766.68,124.20" fill="#216e39" stroke="#ffffff" stroke-width="0.6"><title>2026-11-28: level 4</title></polygon>
+  <polygon points="773.08,127.90 773.08,135.30 766.68,139.00 760.27,135.30 760.27,127.90 766.68,124.20" fill="#30a14e" stroke="#ffffff" stroke-width="0.6"><title>2026-11-28: level 3</title></polygon>
   <text x="641.3" y="160.9" fill="#656d76" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11">Less</text>
   <polygon points="678.52,153.90 678.52,159.90 673.32,162.90 668.12,159.90 668.12,153.90 673.32,150.90" fill="#ebedf0" stroke="#ffffff" stroke-width="0.5"/>
   <polygon points="694.52,153.90 694.52,159.90 689.32,162.90 684.12,159.90 684.12,153.90 689.32,150.90" fill="#9be9a8" stroke="#ffffff" stroke-width="0.5"/>
