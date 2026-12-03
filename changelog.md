@@ -23,7 +23,7 @@ All notable changes, profile revisions, and portfolio updates for the AMFI-Disab
 
 - The scheduled profile update retries incomplete contribution calendars and preserves the published graphs when the source is unavailable. 贡献日历不完整时会重试；数据源不可用时保留已发布的图表。
 
-- Refreshed dark and light hexagonal contribution SVG assets via the scheduled activity graph workflow (latest refresh: 2026-11-30).
+- Refreshed dark and light hexagonal contribution SVG assets via the scheduled activity graph workflow (latest refresh: 2026-12-03).
 
 - Refresh the public Star History scope and owner totals from the daily inventory. Link the chess showcase to the standalone practice board.
 
